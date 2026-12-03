@@ -1,0 +1,24 @@
+# Executive theme: graphite neutrals, one navy accent, IBM Plex (tabular figures by default).
+[theme]
+base = "light"
+primaryColor = "#1F3A5F"
+backgroundColor = "#F7F8FA"
+secondaryBackgroundColor = "#F2F2F0"
+textColor = "#1D1F22"
+linkColor = "#1F3A5F"
+borderColor = "rgba(29, 31, 34, 0.10)"
+dataframeBorderColor = "rgba(29, 31, 34, 0.08)"
+dataframeHeaderBackgroundColor = "#F2F2F0"
+dataframeHeaderTextColor = "#5C6066"
+showWidgetBorder = true
+redColor = "#A8423A"
+greenColor = "#3F7A55"
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+headingFontWeights = [500, 500, 500, 500, 500, 500]
+headingFontSizes = ["2rem", "1.25rem", "1rem", "1rem", "1rem", "1rem"]
+metricValueFontSize = "1.875rem"
+metricValueFontWeight = 400
+baseRadius = "8px"
+buttonRadius = "8px"

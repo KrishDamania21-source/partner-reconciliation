@@ -6,6 +6,8 @@ A working prototype of a partner incentive reconciliation tool, built on Databri
 
 All data is illustrative: one quarter (Q3 2026), six fictional travel partners, five regions, made up end to end.
 
+![Overview: sales vs plan, overpayment avoided, sales pending approval and status by region](docs/screenshots/overview.png)
+
 ## The problem
 
 Commercial data lives in different systems, owned by different teams, in different formats. Before anyone can decide what to pay a partner, someone has to reconcile it by hand: matching names, converting currencies, chasing resubmitted reports and explaining gaps. Under time pressure, partners often get paid on whatever they claimed.
@@ -48,6 +50,48 @@ FX, mappings          FX, metros    region summary   How it works
 | 6. Incentives | Tier rate on all verified sales, +1% at 110% of quarterly target, capped | 1 overpayment |
 | 7. Route to a person | Anything the rules can't settle goes to the region manager with evidence | 3 items |
 
+## Workflow
+
+```mermaid
+flowchart LR
+    A[Raw data<br/>bookings, partner reports,<br/>agreements, plan, FX] --> B[Run pipeline<br/>7 rules in SQL]
+    B --> C[Gold tables<br/>reconciliation, incentives,<br/>approval queue, region summary]
+    C --> D{Anything the rules<br/>can't settle?}
+    D -- No --> G[Complete<br/>Finance pays]
+    D -- Yes --> E[On hold<br/>Region manager decides<br/>in Approvals]
+    E --> F[Decision logged<br/>one row per item, who and when]
+    F --> H[Awaiting rerun]
+    H -- Run pipeline --> B
+```
+
+Every partner and region carries one of three statuses:
+
+| Status | Meaning | Who acts |
+|---|---|---|
+| **On hold** · reason | Has an open item: a name to approve, an overpayment to confirm or a bonus to review | Region manager |
+| **Awaiting rerun** | Every item is decided, but the pipeline hasn't run since the latest decision | Run pipeline |
+| **Complete** | Nothing open and the numbers reflect every decision | Finance pays |
+
+A typical run: approve the name *Lonestar Journeys Inc.* → **Run pipeline** → Texas sales pending drop from $277,030 to $0 and the queue shrinks.
+
+## Screenshots
+
+**Approvals:** each exception with the evidence, a recommendation and one-click decisions
+
+![Approvals](docs/screenshots/approvals.png)
+
+**Region briefs**
+
+![Region briefs](docs/screenshots/region-briefs.png)
+
+**How it works:** the problem, the logic and how it runs
+
+![How it works: the problem](docs/screenshots/how-it-works-problem.png)
+
+![How it works: the logic](docs/screenshots/how-it-works-logic.png)
+
+![How it works: how it runs](docs/screenshots/how-it-works-runs.png)
+
 ## Design decisions
 
 - **Grain first.** Bookings are one row per ticket; partner reports are one row per partner, route and month. The two are reconciled at partner, metro and month, the most detailed level both sides can honestly support.
@@ -63,6 +107,7 @@ FX, mappings          FX, metros    region summary   How it works
 - `app.py`: the Streamlit app (Overview, Approvals, Region briefs, How it works)
 - `pipeline/01–06_*.sql`: rebuilds the gold tables, run in order by the app's **Run pipeline** button
 - `data/`: the illustrative source tables and the answer key
+- `docs/screenshots/`: screenshots of each screen
 - `server.py`, `security.py`, `app_diagnostics.py`: Databricks Apps entry point, security headers and diagnostics
 - `app.yaml`: app command
 

@@ -1,0 +1,15 @@
+airport_code,airport_name,metro_code,region_name
+DFW,Dallas/Fort Worth,DFW,Texas
+LAX,Los Angeles,LAX,West
+SFO,San Francisco,SFO,West
+SEA,Seattle,SEA,West
+JFK,New York JFK,NYC,Northeast
+LGA,New York LaGuardia,NYC,Northeast
+EWR,Newark,NYC,Northeast
+BOS,Boston,BOS,Northeast
+MIA,Miami,MIA,Southeast
+MCO,Orlando,MCO,Southeast
+LHR,London Heathrow,LON,International
+LGW,London Gatwick,LON,International
+CUN,Cancun,CUN,International
+MEX,Mexico City,MEX,International

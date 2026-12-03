@@ -1,0 +1,12 @@
+account_id,account_name,industry,last_booking_date_before_2026,claimed_new_by_partner,claim_date
+A001,Lone Star Analytics,Finance,2023-05-02,,
+A002,Prairie Energy Co,Energy,2025-11-14,,
+A003,Bluebonnet Health,Healthcare,2024-09-30,,
+A004,Trinity Capital,Finance,2025-06-18,,
+A005,Mesa Retail Group,Retail,2022-01-21,,
+A006,Ironwood Manufacturing,Manufacturing,2025-02-07,,
+A007,Summit Advisory,Consulting,2024-12-03,,
+A008,Redbird Software,Technology,2025-08-22,,
+A016,Brazos Foods,Food,,4528711,2026-07-20
+A017,Sabine Telecom,Telecom,2019-04-10,4528711,2026-08-05
+A018,Harbor Point Media,Media,2024-03-11,4528711,2026-09-12

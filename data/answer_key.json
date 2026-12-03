@@ -1,0 +1,119 @@
+{
+  "partners": [
+    {
+      "partner": "Skyway Travel",
+      "partner_code": "4528711",
+      "our_sales_usd": 935000,
+      "claimed_sales_usd": 1055817.64,
+      "variance_usd": 120817.64,
+      "variance_pct": 12.92,
+      "tier_ours": 1,
+      "tier_claimed": 2,
+      "stretch_ours": false,
+      "stretch_claimed": true,
+      "incentive_ours": 18700.0,
+      "incentive_claimed": 52790.88,
+      "overpayment_if_trusted": 34090.88
+    },
+    {
+      "partner": "Lone Star Journeys",
+      "partner_code": "4519033",
+      "our_sales_usd": 620000,
+      "claimed_sales_usd": 657396.46,
+      "variance_usd": 37396.46,
+      "variance_pct": 6.03,
+      "tier_ours": 1,
+      "tier_claimed": 1,
+      "stretch_ours": true,
+      "stretch_claimed": true,
+      "incentive_ours": 18600.0,
+      "incentive_claimed": 19721.89,
+      "overpayment_if_trusted": 1121.89
+    },
+    {
+      "partner": "Atlantic Voyages",
+      "partner_code": "9120455",
+      "our_sales_usd": 410000,
+      "claimed_sales_usd": 399998.03,
+      "variance_usd": -10001.97,
+      "variance_pct": -2.44,
+      "tier_ours": 1,
+      "tier_claimed": 1,
+      "stretch_ours": false,
+      "stretch_claimed": false,
+      "incentive_ours": 8200.0,
+      "incentive_claimed": 7999.96,
+      "overpayment_if_trusted": -200.04
+    },
+    {
+      "partner": "Pacific Crest Travel",
+      "partner_code": "4533210",
+      "our_sales_usd": 540000,
+      "claimed_sales_usd": 539990.0,
+      "variance_usd": -10.0,
+      "variance_pct": -0.0,
+      "tier_ours": 1,
+      "tier_claimed": 1,
+      "stretch_ours": false,
+      "stretch_claimed": false,
+      "incentive_ours": 10800.0,
+      "incentive_claimed": 10799.8,
+      "overpayment_if_trusted": -0.2
+    },
+    {
+      "partner": "Gulf Coast Getaways",
+      "partner_code": "4541876",
+      "our_sales_usd": 300000,
+      "claimed_sales_usd": 300000.0,
+      "variance_usd": 0.0,
+      "variance_pct": 0.0,
+      "tier_ours": 1,
+      "tier_claimed": 1,
+      "stretch_ours": false,
+      "stretch_claimed": false,
+      "incentive_ours": 6000.0,
+      "incentive_claimed": 6000.0,
+      "overpayment_if_trusted": 0.0
+    },
+    {
+      "partner": "Metroplex Business Travel",
+      "partner_code": "4550012",
+      "our_sales_usd": 480000,
+      "claimed_sales_usd": 480010.0,
+      "variance_usd": 10.0,
+      "variance_pct": 0.0,
+      "tier_ours": 1,
+      "tier_claimed": 1,
+      "stretch_ours": false,
+      "stretch_claimed": false,
+      "incentive_ours": 9600.0,
+      "incentive_claimed": 9600.2,
+      "overpayment_if_trusted": 0.2
+    }
+  ],
+  "explanations": {
+    "Skyway Travel": {
+      "taxes_included": 99815.58,
+      "refunds_not_netted": 21002.06
+    },
+    "Lone Star Journeys": {
+      "refunds_not_netted": 37396.46
+    },
+    "Atlantic Voyages": {
+      "late_tickets_not_reported_sep28_30": 10001.98,
+      "superseded_aug_v1_ignored": true
+    }
+  },
+  "new_account_claims_skyway": {
+    "A016 Brazos Foods": "valid (never booked)",
+    "A017 Sabine Telecom": "valid (last booked 2019, outside 5 years)",
+    "A018 Harbor Point Media": "INVALID (booked 2024-03-11)"
+  },
+  "new_account_bonus": {
+    "claimed": 6000,
+    "valid": 4000,
+    "overclaim": 2000
+  },
+  "duplicates_in_bookings": 6,
+  "total_overpayment_if_claims_trusted": 37012.73
+}

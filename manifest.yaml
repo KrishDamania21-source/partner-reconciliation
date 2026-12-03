@@ -1,3 +1,3 @@
 version: 1
-name: "Hello world"
-description: "A basic starter application."
+name: "Partner Reconciliation"
+description: "Reconciles partner incentive claims against bookings and routes exceptions to a manager for approval."

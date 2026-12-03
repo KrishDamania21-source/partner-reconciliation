@@ -1,0 +1,7 @@
+agreement_id,partner_code,effective_start,effective_end,measurement_basis,basis_currency,measurement_period,tier1_threshold,tier1_rate,tier2_threshold,tier2_rate,eligible_scope,incentive_cap,quarterly_target,stretch_threshold_pct,stretch_bonus_rate,new_account_bonus,new_account_lookback_years
+AGR-2026-001,4528711,2026-01-01,2026-12-31,"Base fare, net of refunds, excl. taxes and fees",USD,Quarterly,500000,0.02,1000000,0.04,All routes,60000,900000,0.1,0.01,2000,5
+AGR-2026-002,4519033,2026-01-01,2026-12-31,"Base fare, net of refunds, excl. taxes and fees",USD,Quarterly,400000,0.02,800000,0.035,All routes,40000,550000,0.1,0.01,0,5
+AGR-2026-003,9120455,2026-01-01,2026-12-31,"Base fare, net of refunds, excl. taxes and fees",USD,Quarterly,300000,0.02,600000,0.035,All routes,30000,450000,0.1,0.01,0,5
+AGR-2026-004,4533210,2026-01-01,2026-12-31,"Base fare, net of refunds, excl. taxes and fees",USD,Quarterly,400000,0.02,700000,0.035,All routes,40000,520000,0.1,0.01,0,5
+AGR-2026-005,4541876,2026-01-01,2026-12-31,"Base fare, net of refunds, excl. taxes and fees",USD,Quarterly,250000,0.02,500000,0.03,All routes,25000,320000,0.1,0.01,0,5
+AGR-2026-006,4550012,2026-01-01,2026-12-31,"Base fare, net of refunds, excl. taxes and fees",USD,Quarterly,400000,0.02,800000,0.035,All routes,40000,470000,0.1,0.01,0,5

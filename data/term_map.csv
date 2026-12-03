@@ -1,0 +1,16 @@
+term,certified_term,rule
+revenue,sales_usd,"Base fare net of refunds, excl. taxes, USD"
+sales,sales_usd,
+total fare,sales_usd,
+ticket value,sales_usd,
+plan,plan_revenue,Latest approved version
+target,plan_revenue,
+budget,plan_revenue,
+reforecast,plan_revenue,
+MA,Meridian Airlines,
+Meridian,Meridian Airlines,
+J,Business,
+W,Premium Economy,
+Y,Economy,
+Biz,Business,
+Econ,Economy,

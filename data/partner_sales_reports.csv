@@ -1,0 +1,70 @@
+report_month,partner_name,partner_ref,route_reported,carrier,cabin_reported,tickets_reported,sales_reported,currency,refunds_netted,submitted_date,version
+Jul-2026,Lonestar Journeys Inc.,,Dallas–Cancun,Meridian,Economy,132,73561.42,USD,,2026-08-06,1
+Aug-2026,LONE STAR JOURNEYS LLC,,Dallas–Cancun,Meridian,Econ,94,50812.79,USD,,2026-09-04,1
+Sep-2026,Lonestar Journeys Inc.,,Dallas–Cancun,Meridian,All,94,51337.64,USD,,2026-10-05,1
+Jul-2026,LONE STAR JOURNEYS LLC,,Dallas–New York,Meridian,Economy,97,39666.9,USD,,2026-08-05,1
+Aug-2026,LONE STAR JOURNEYS LLC,,Dallas–New York,Meridian,All,114,46351.33,USD,,2026-09-05,1
+Sep-2026,Lonestar Journeys Inc.,,Dallas–New York,Meridian,Economy,75,31806.98,USD,,2026-10-04,1
+Jul-2026,Lone Star Journeys,,Dallas–New York,Meridian,Econ,91,39531.16,USD,,2026-08-04,1
+Aug-2026,Lone Star Journeys,,Dallas–New York,Meridian,Econ,92,41048.05,USD,,2026-09-05,1
+Sep-2026,Lone Star Journeys,,Dallas–New York,Meridian,Economy,106,47966.69,USD,,2026-10-06,1
+Jul-2026,Lone Star Journeys,,Dallas–Los Angeles,Meridian,Econ,100,42269.44,USD,,2026-08-05,1
+Aug-2026,Lonestar Journeys Inc.,,Dallas–Los Angeles,Meridian,All,100,43020.34,USD,,2026-09-05,1
+Sep-2026,Lonestar Journeys Inc.,,Dallas–Los Angeles,Meridian,Economy,107,45037.4,USD,,2026-10-07,1
+Jul-2026,Lone Star Journeys,,Dallas–Miami,Meridian,Economy,102,36200.71,USD,,2026-08-05,1
+Aug-2026,LONE STAR JOURNEYS LLC,,Dallas–Miami,Meridian,Economy,101,35146.29,USD,,2026-09-08,1
+Sep-2026,LONE STAR JOURNEYS LLC,,Dallas–Miami,Meridian,Economy,95,33639.32,USD,,2026-10-09,1
+2026-07,SKYWAY TRAVEL LLC,SKY-0042,DFW-BOS,MA,J/Y mix,93,51044.3,USD,N,2026-08-08,1
+2026-08,SKYWAY TRAVEL LLC,SKY-0042,DFW-BOS,MA,All cabins,96,55208.96,USD,N,2026-09-05,1
+2026-09,SKYWAY TRAVEL LLC,SKY-0042,DFW-BOS,MA,J/Y mix,81,48389.71,USD,N,2026-10-07,1
+2026-07,SKYWAY TRAVEL LLC,SKY-0042,DFW-JFK,MA,All cabins,87,45690.52,USD,N,2026-08-09,1
+2026-08,SKYWAY TRAVEL LLC,SKY-0042,DFW-JFK,MA,J/Y mix,80,47227.3,USD,N,2026-09-08,1
+2026-09,SKYWAY TRAVEL LLC,SKY-0042,DFW-JFK,MA,All cabins,81,44308.08,USD,N,2026-10-09,1
+2026-07,SKYWAY TRAVEL LLC,SKY-0042,DFW-LAX,MA,All cabins,101,49020.12,USD,N,2026-08-04,1
+2026-08,SKYWAY TRAVEL LLC,SKY-0042,DFW-LAX,MA,All cabins,88,43837.87,USD,N,2026-09-06,1
+2026-09,SKYWAY TRAVEL LLC,SKY-0042,DFW-LAX,MA,All cabins,73,33870.88,USD,N,2026-10-06,1
+2026-07,SKYWAY TRAVEL LLC,SKY-0042,DFW-LGA,MA,All cabins,83,41225.42,USD,N,2026-08-06,1
+2026-08,SKYWAY TRAVEL LLC,SKY-0042,DFW-LGA,MA,All cabins,92,47311.11,USD,N,2026-09-04,1
+2026-09,SKYWAY TRAVEL LLC,SKY-0042,DFW-LGA,MA,J/Y mix,85,47193.69,USD,N,2026-10-09,1
+2026-07,SKYWAY TRAVEL LLC,SKY-0042,DFW-LHR,MA,All cabins,100,215621.24,USD,N,2026-08-08,1
+2026-08,SKYWAY TRAVEL LLC,SKY-0042,DFW-LHR,MA,J/Y mix,93,166297.02,USD,N,2026-09-07,1
+2026-09,SKYWAY TRAVEL LLC,SKY-0042,DFW-LHR,MA,J/Y mix,67,119571.42,USD,N,2026-10-07,1
+2026-07,Pacific Crest Travel,,DFW-LAX,MA,All cabins,98,56800,USD,Y,2026-08-07,1
+2026-08,Pacific Crest Travel,,DFW-LAX,MA,All cabins,119,67310,USD,Y,2026-09-07,1
+2026-09,Pacific Crest Travel,,DFW-LAX,MA,All cabins,93,53870,USD,Y,2026-10-04,1
+2026-07,Pacific Crest Travel,,DFW-SEA,MA,All cabins,87,57120,USD,Y,2026-08-08,1
+2026-08,Pacific Crest Travel,,DFW-SEA,MA,All cabins,103,69260,USD,Y,2026-09-05,1
+2026-09,Pacific Crest Travel,,DFW-SEA,MA,All cabins,89,54580,USD,Y,2026-10-07,1
+2026-07,Pacific Crest Travel,,DFW-SFO,MA,All cabins,93,54470,USD,Y,2026-08-06,1
+2026-08,Pacific Crest Travel,,DFW-SFO,MA,All cabins,89,53430,USD,Y,2026-09-03,1
+2026-09,Pacific Crest Travel,,DFW-SFO,MA,All cabins,112,73150,USD,Y,2026-10-07,1
+2026-07,Gulf Coast Getaways,,DFW-CUN,MA,All cabins,83,44880,USD,Y,2026-08-03,1
+2026-08,Gulf Coast Getaways,,DFW-CUN,MA,All cabins,66,40000,USD,Y,2026-09-05,1
+2026-09,Gulf Coast Getaways,,DFW-CUN,MA,All cabins,78,47810,USD,Y,2026-10-05,1
+2026-07,Gulf Coast Getaways,,DFW-MCO,MA,All cabins,104,37290,USD,Y,2026-08-09,1
+2026-08,Gulf Coast Getaways,,DFW-MCO,MA,All cabins,73,26540,USD,Y,2026-09-03,1
+2026-09,Gulf Coast Getaways,,DFW-MCO,MA,All cabins,68,23420,USD,Y,2026-10-04,1
+2026-07,Gulf Coast Getaways,,DFW-MIA,MA,All cabins,68,26790,USD,Y,2026-08-09,1
+2026-08,Gulf Coast Getaways,,DFW-MIA,MA,All cabins,72,26930,USD,Y,2026-09-08,1
+2026-09,Gulf Coast Getaways,,DFW-MIA,MA,All cabins,70,26340,USD,Y,2026-10-06,1
+2026-07,Metroplex Business Travel,,DFW-JFK,MA,All cabins,108,67540,USD,Y,2026-08-08,1
+2026-08,Metroplex Business Travel,,DFW-JFK,MA,All cabins,92,54610,USD,Y,2026-09-07,1
+2026-09,Metroplex Business Travel,,DFW-JFK,MA,All cabins,89,51610,USD,Y,2026-10-03,1
+2026-07,Metroplex Business Travel,,DFW-LAX,MA,All cabins,83,49970,USD,Y,2026-08-09,1
+2026-08,Metroplex Business Travel,,DFW-LAX,MA,All cabins,90,48090,USD,Y,2026-09-06,1
+2026-09,Metroplex Business Travel,,DFW-LAX,MA,All cabins,74,42060,USD,Y,2026-10-09,1
+2026-07,Metroplex Business Travel,,DFW-MEX,MA,All cabins,95,67160,USD,Y,2026-08-04,1
+2026-08,Metroplex Business Travel,,DFW-MEX,MA,All cabins,84,57930,USD,Y,2026-09-05,1
+2026-09,Metroplex Business Travel,,DFW-MEX,MA,All cabins,65,41040,USD,Y,2026-10-06,1
+07/2026,Atlantic Voyages Ltd,AV-UK-118,LON/DFW,Meridian Airlines,All cabins,52,39589.24,GBP,Y,2026-08-07,1
+08/2026,Atlantic Voyages Ltd,AV-UK-118,LON/DFW,Meridian Airlines,All cabins,49,36600.27,GBP,Y,2026-09-07,2
+08/2026,Atlantic Voyages Ltd,AV-UK-118,LON/DFW,Meridian Airlines,All cabins,49,43188.32,GBP,Y,2026-09-04,1
+09/2026,Atlantic Voyages Ltd,AV-UK-118,LON/DFW,Meridian Airlines,All cabins,49,34640.98,GBP,Y,2026-10-09,1
+07/2026,Atlantic Voyages Ltd,AV-UK-118,LON/DFW,Meridian Airlines,All cabins,51,45583.23,GBP,Y,2026-08-06,1
+08/2026,Atlantic Voyages Ltd,AV-UK-118,LON/DFW,Meridian Airlines,All cabins,44,32559.83,GBP,Y,2026-09-09,2
+08/2026,Atlantic Voyages Ltd,AV-UK-118,LON/DFW,Meridian Airlines,All cabins,44,38420.59,GBP,Y,2026-09-06,1
+09/2026,Atlantic Voyages Ltd,AV-UK-118,LON/DFW,Meridian Airlines,All cabins,29,25943.15,GBP,Y,2026-10-07,1
+07/2026,Atlantic Voyages Ltd,AV-UK-118,LON/MIA,Meridian Airlines,All cabins,41,36802.7,GBP,Y,2026-08-09,1
+08/2026,Atlantic Voyages Ltd,AV-UK-118,LON/MIA,Meridian Airlines,All cabins,52,41683.25,GBP,Y,2026-09-06,2
+08/2026,Atlantic Voyages Ltd,AV-UK-118,LON/MIA,Meridian Airlines,All cabins,52,49186.24,GBP,Y,2026-09-03,1
+09/2026,Atlantic Voyages Ltd,AV-UK-118,LON/MIA,Meridian Airlines,All cabins,29,21780.67,GBP,Y,2026-10-08,1
